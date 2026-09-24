@@ -13,14 +13,14 @@ export const profile = {
   tagline: "Full-Stack & Cloud Solutions Expert",
   location: "Dhaka, Bangladesh",
   email: "tulshidas37@gmail.com",
-  phone: "+880 1580614567",
+  phone: "+8801300898151",
   /** Square portrait; the hero falls back to an initials monogram if null. */
   photo: "/assets/profile.jpg" as string | null,
   resumeFile: "/assets/Tulshi_Chandra_Das_Resume.pdf",
   summary:
-    "Senior .NET Developer and AI Innovator with 6+ years of experience delivering scalable enterprise applications. Proficient in ASP.NET Core, Entity Framework, and MSSQL, with emerging expertise in AI integration as a productivity tool. Adept at full stack development, mentoring developers, and driving digital transformations through both traditional and AI-powered solutions. Passionate about building cutting-edge, user-centric, robust software solutions for dynamic industries.",
+    "Senior .NET Developer and AI Innovator with 6+ years of experience delivering scalable enterprise applications. Proficient in ASP.NET Core, Entity Framework, and SQL Server, with emerging expertise in AI integration as a productivity tool. Adept at full stack development, mentoring developers, and driving digital transformations through both traditional and AI-powered solutions. Passionate about building cutting-edge, user-centric, robust software solutions for dynamic industries.",
   languages: [
-    { label: "English", value: "Medium Fluent" },
+    { label: "English", value: "Professional Speaking" },
     { label: "Bengali", value: "Native" },
   ],
 };
@@ -58,7 +58,9 @@ export const experience: Experience[] = [
       "C#",
       "ASP.NET Core",
       "Entity Framework",
-      "MSSQL",
+      "SQL Server",
+      "Redis",
+      "RabbitMQ",
       "TypeScript",
       "React",
       "WinForms",
@@ -80,7 +82,7 @@ export const experience: Experience[] = [
     stack: [
       "C#",
       "ASP.NET Core",
-      "MSSQL",
+      "SQL Server",
       "NoSQL",
       "TypeScript",
       "Angular",
@@ -136,8 +138,8 @@ export const projects: Project[] = [
     name: "MyHome",
     role: "Senior Developer",
     org: "BJIT",
-    link: "https://myhome-aspire.proexcel.com.ph",
-    linkLabel: "myhome-aspire.proexcel.com.ph",
+    link: null,
+    linkLabel: null,
     description:
       "A service maintenance system for residents featuring thousands of houses and properties to rent, parking, and amenities booking with custom service management.",
     tags: ["ASP.NET Core", "MVC", "MongoDB", "Azure"],
@@ -151,17 +153,17 @@ export const projects: Project[] = [
     status: "In development",
     description:
       "An asset management system enabling maintainers of the assets to handle an asset’s physical state, acquisition information, pricing, repairing, and configuring maintenance workflow for engineers.",
-    tags: ["ASP.NET Core", "MVC", "Entity Framework", "MSSQL"],
+    tags: ["ASP.NET Core", "MVC", "Entity Framework", "SQL Server"],
   },
   {
     name: "NRW",
     role: "Senior Developer",
     org: "BJIT",
-    link: "https://nrw.cwasabd.org",
-    linkLabel: "nrw.cwasabd.org",
+    link: null,
+    linkLabel: null,
     description:
       "A service maintenance system for residents featuring thousands of houses and properties to rent, parking, and amenities booking with custom service management.",
-    tags: ["ASP.NET Core", "MSSQL", "React", "Docker"],
+    tags: ["ASP.NET Core", "SQL Server", "Redis", "RabbitMQ", "React", "Docker"],
   },
   {
     name: "BIS",
@@ -181,7 +183,7 @@ export const projects: Project[] = [
     linkLabel: "reganalytics.com",
     description:
       "A compliance platform providing real-time updates on global trade regulations. Upgraded its technology and framework for a measurable performance improvement across the application.",
-    tags: ["ASP.NET Core", "React", "MSSQL", "AWS"],
+    tags: ["ASP.NET Core", "React", "SQL Server", "AWS"],
   },
   {
     name: "WebEvv",
@@ -201,7 +203,7 @@ export const projects: Project[] = [
     linkLabel: "devensoft.com",
     description:
       "A merger and acquisition platform serving millions of users with seamless and reliable services.",
-    tags: ["C#", "ASP.NET", "MVC", "MSSQL"],
+    tags: ["C#", "ASP.NET", "MVC", "SQL Server"],
   },
   {
     name: "P1ston",
@@ -231,6 +233,8 @@ export type SkillIcon =
   | "monitor"
   | "network"
   | "database"
+  | "messaging"
+  | "principles"
   | "cloud"
   | "settings"
   | "sparkles"
@@ -262,7 +266,7 @@ export const skillGroups: SkillGroup[] = [
     items: ["React", "Angular", "Redux", "Bootstrap"],
   },
   {
-    title: "Architectures & Patterns",
+    title: "Architectures",
     icon: "network",
     items: [
       "CQRS",
@@ -274,16 +278,26 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
+    title: "Paradigms & Principles",
+    icon: "principles",
+    items: ["OOP", "SOLID Principles", "Functional Programming"],
+  },
+  {
     title: "Databases",
     icon: "database",
     items: [
-      "MSSQL (Proficient)",
+      "SQL Server (Proficient)",
       "MongoDB",
       "MySQL",
       "DynamoDB",
       "Azure Cosmos DB",
       "SQLite",
     ],
+  },
+  {
+    title: "Messaging & Caching",
+    icon: "messaging",
+    items: ["Redis", "RabbitMQ"],
   },
   {
     title: "Cloud Platforms",
@@ -296,7 +310,18 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "DevOps & Tools",
     icon: "settings",
-    items: ["Git", "Azure DevOps", "TFS", "Docker", "Jenkins", "IIS", "Jira"],
+    items: [
+      "Git",
+      "Azure DevOps",
+      "TFS",
+      "Docker",
+      "Jenkins",
+      "IIS",
+      "Jira",
+      "CI/CD",
+      "Visual Studio",
+      "Rider",
+    ],
   },
   {
     title: "AI Tools & Technologies",
@@ -312,7 +337,15 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Other Skills",
     icon: "wrench",
-    items: ["Entity Framework Core", "REST", "LINQ", "NUnit", "xUnit"],
+    items: [
+      "Entity Framework Core",
+      "REST",
+      "LINQ",
+      "Test Driven Development (TDD)",
+      "NUnit",
+      "xUnit",
+      "Moq",
+    ],
   },
   {
     title: "Agile Methodologies",
@@ -334,7 +367,7 @@ export const coreTech = [
   "Node.js",
   "NestJS",
   "Electron",
-  "MSSQL",
+  "SQL Server",
   "MongoDB",
   "AWS",
   "Azure",
