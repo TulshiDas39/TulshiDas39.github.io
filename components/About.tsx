@@ -1,4 +1,4 @@
-import { Boxes, Cloud, GraduationCap, Users } from "lucide-react";
+import { Bot, Boxes, GraduationCap, Users } from "lucide-react";
 import { education, profile } from "@/data/resume";
 import Reveal from "./Reveal";
 import Section from "./Section";
@@ -10,9 +10,9 @@ const pillars = [
     body: "CQRS, domain-driven design and microservices applied where they earn their keep — not as decoration.",
   },
   {
-    Icon: Cloud,
-    title: "Cloud-native delivery",
-    body: "AWS and Azure workloads, containerised with Docker and shipped through Azure DevOps and Jenkins pipelines.",
+    Icon: Bot,
+    title: "Agents in the delivery loop",
+    body: "Multi-agent tooling built into the SDLC — with human approval gates kept on the decisions that matter.",
   },
   {
     Icon: Users,

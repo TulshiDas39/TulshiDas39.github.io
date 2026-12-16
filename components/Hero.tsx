@@ -43,7 +43,7 @@ export default function Hero() {
                 <span className="relative inline-flex size-2 rounded-full bg-accent" />
               </span>
               <span className="font-mono text-[11px] tracking-wide text-fg-muted">
-                Open to senior &amp; principal .NET roles
+                Open to Senior &amp; Principal Software Engineer roles
               </span>
             </motion.div>
 
@@ -64,9 +64,9 @@ export default function Hero() {
               className="mt-6 max-w-xl text-base leading-relaxed text-fg-muted md:text-lg"
             >
               <span className="font-medium text-fg">{profile.role}</span> with
-              6+ years shipping enterprise platforms on ASP.NET Core, MSSQL and
-              the cloud — asset management, property portals, compliance and
-              supply-chain systems used at scale.
+              6+ years shipping enterprise platforms across TypeScript,
+              React, Node.js and .NET — asset management, property portals,
+              compliance and supply-chain systems used at scale.
             </motion.p>
 
             <motion.div
@@ -193,7 +193,7 @@ export default function Hero() {
                 <span className="text-accent">AWS</span> Certified
               </div>
               <div className="panel absolute -right-6 bottom-14 rounded-xl px-3.5 py-2 font-mono text-[11px] text-fg-muted shadow-xl">
-                <span className="text-accent">6+</span> yrs .NET
+                <span className="text-accent">6+</span> yrs full-stack
               </div>
             </div>
           </motion.div>

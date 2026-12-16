@@ -1,6 +1,6 @@
 # tulshidas39.github.io
 
-Personal portfolio of **Tulshi Chandra Das** — Principal Software Engineer (.NET).
+Personal portfolio of **Tulshi Chandra Das** — Principal Software Engineer.
 
 Live at <https://tulshidas39.github.io/>.
 

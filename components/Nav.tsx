@@ -78,9 +78,6 @@ export default function Nav() {
           </span>
           <span className="hidden font-display text-sm font-semibold tracking-tight text-fg sm:block">
             {profile.shortName}
-            <span className="ml-1.5 font-mono text-[11px] font-normal text-fg-faint">
-              .NET
-            </span>
           </span>
         </a>
 

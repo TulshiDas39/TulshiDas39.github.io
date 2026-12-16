@@ -1,7 +1,7 @@
 /**
  * Single source of truth for every piece of content on the site.
  *
- * Sourced from Tulshi_Chandra_Das_Resume.Net.docx; every external URL comes
+ * Sourced from Tulshi_Chandra_Das_Resume.docx; every external URL comes
  * from the link annotations embedded in Tulshi_Chandra_Das_Resume.Net.pdf.
  */
 
@@ -9,8 +9,8 @@ export const profile = {
   name: "Tulshi Chandra Das",
   shortName: "Tulshi Das",
   initials: "TD",
-  role: "Principal Software Engineer (.NET)",
-  tagline: "Full-Stack & Cloud Solutions Expert",
+  role: "Principal Software Engineer",
+  tagline: "Full-Stack & Cross-Platform Development",
   location: "Dhaka, Bangladesh",
   email: "tulshidas37@gmail.com",
   phone: "+8801300898151",
@@ -18,7 +18,7 @@ export const profile = {
   photo: "/assets/profile.jpg" as string | null,
   resumeFile: "/assets/Tulshi_Chandra_Das_Resume.pdf",
   summary:
-    "Senior .NET Developer and AI Innovator with 6+ years of experience delivering scalable enterprise applications. Proficient in ASP.NET Core, Entity Framework, and SQL Server, with emerging expertise in AI integration as a productivity tool. Adept at full stack development, mentoring developers, and driving digital transformations through both traditional and AI-powered solutions. Passionate about building cutting-edge, user-centric, robust software solutions for dynamic industries.",
+    "Principal Software Engineer with 6+ years of experience designing and delivering scalable backend and full-stack systems. Author and maintainer of LithiumGit, a cross-platform desktop Git client built with React and Electron. Experienced in technical leadership — setting architecture, mentoring engineers, and running code review across distributed teams. Currently building AI agents and automation tooling into the software development lifecycle.",
   languages: [
     { label: "English", value: "Professional Speaking" },
     { label: "Bengali", value: "Native" },
@@ -55,19 +55,20 @@ export const experience: Experience[] = [
     location: "Dhaka, Bangladesh",
     period: "September 2023 — Present",
     stack: [
+      "TypeScript",
+      "Python",
       "C#",
       "ASP.NET Core",
       "Entity Framework",
       "SQL Server",
       "Redis",
       "RabbitMQ",
-      "TypeScript",
       "React",
-      "WinForms",
       "Azure",
       "Docker",
     ],
     highlights: [
+      "Leading the AI transformation initiative — designing and building the Agent Platform, a multi-agent delivery pipeline bringing AI agents into the software development lifecycle with human approval gates on high-impact decisions.",
       "Leading the development of FEIM, an asset management system enabling maintainers of the assets to handle an asset’s physical state, acquisition information, pricing, repairing, and configuring maintenance workflow for engineers.",
       "Customizing and maintaining MyHome, a property portal featuring thousands of houses and properties to rent, parking, amenities booking with custom service management for users (service requestors) and property administrators.",
       "Maintaining IMPORTs, an enterprise property and project management system providing comprehensive CRUD operations, Excel import processing, and role-based access control across multiple entities (projects, properties, tenants, contracts, parking).",
@@ -80,11 +81,11 @@ export const experience: Experience[] = [
     location: "Dhaka, Bangladesh",
     period: "January 2020 — August 2023",
     stack: [
+      "TypeScript",
       "C#",
       "ASP.NET Core",
       "SQL Server",
       "NoSQL",
-      "TypeScript",
       "Angular",
       "React",
       "Node.js",
@@ -104,7 +105,7 @@ export const experience: Experience[] = [
     period: "January 2019 — June 2019",
     stack: ["C#", "JavaScript", "ElectronJS", "AngularJS"],
     highlights: [
-      "Learned, built and maintained features for desktop and web applications, focusing on gaining hands-on experience in real life software solutions.",
+      "Learned, built and maintained features for desktop and web applications, focusing on gaining hands-on experience in real-life software solutions.",
       "Collaborated with senior engineers to build scalable solutions for real-time activity monitoring at computer devices.",
     ],
   },
@@ -133,6 +134,17 @@ export const projects: Project[] = [
       "A clean, fast Git client that makes everyday version-control tasks simple and visual. The interactive graph explains history at a glance — inspect any commit and run merge, rebase, cherry-pick or branch creation right in context. Origin-independent: it works with GitHub, GitLab, Bitbucket, Gerrit or any other Git remote, and uses the Git you already have installed. No registration, no sign-in. Free to use.",
     tags: ["Electron", "React", "TypeScript", "Free to use"],
     featured: true,
+  },
+  {
+    name: "Agent Platform",
+    role: "Principal Software Engineer",
+    org: "BJIT",
+    link: null,
+    linkLabel: null,
+    status: "In development",
+    description:
+      "An internal platform that brings AI agents into the software development lifecycle — specialised agents coordinate across planning, implementation and review, with human approval gates on the high-impact decisions.",
+    tags: ["AI Agents", "TypeScript", "Python", "Azure"],
   },
   {
     name: "MyHome",
@@ -247,17 +259,16 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Programming Languages",
     icon: "code",
-    items: ["C#", "JavaScript (TypeScript)", "Python", "C", "C++"],
+    items: ["JavaScript/TypeScript (Proficient)", "C#", "Python", "C", "C++"],
   },
   {
     title: "Frameworks",
     icon: "layers",
     items: [
       "ASP.NET Core",
-      "ASP.NET MVC",
-      "Blazor",
-      "NodeJS (NestJS)",
-      "Electron JS",
+      "Node.js (NestJS)",
+      "NextJS",
+      "ElectronJS",
     ],
   },
   {
@@ -304,7 +315,7 @@ export const skillGroups: SkillGroup[] = [
     icon: "cloud",
     items: [
       "AWS — IAM, EC2, Lambda, S3, SNS, SQS",
-      "Azure — VM, AD, DevOps, App Services",
+      "Azure — DevOps, App Services, Container Apps",
     ],
   },
   {
@@ -312,13 +323,12 @@ export const skillGroups: SkillGroup[] = [
     icon: "settings",
     items: [
       "Git",
-      "Azure DevOps",
-      "TFS",
+      "Linux",
       "Docker",
       "Jenkins",
-      "IIS",
-      "Jira",
       "CI/CD",
+      "Jira",
+      "Azure DevOps",
       "Visual Studio",
       "Rider",
     ],
@@ -356,17 +366,17 @@ export const skillGroups: SkillGroup[] = [
 
 /** Core technologies for the marquee strip beneath the hero. */
 export const coreTech = [
+  "TypeScript",
+  "React",
+  "Next.js",
+  "Node.js",
+  "NestJS",
+  "Electron",
   "C#",
   ".NET",
   "ASP.NET Core",
   "Entity Framework",
-  "Blazor",
-  "TypeScript",
-  "React",
   "Angular",
-  "Node.js",
-  "NestJS",
-  "Electron",
   "SQL Server",
   "MongoDB",
   "AWS",

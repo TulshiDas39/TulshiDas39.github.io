@@ -53,7 +53,7 @@ export default function Contact() {
               </h2>
 
               <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-fg-muted">
-                I&rsquo;m open to senior and principal .NET roles, and to
+                I&rsquo;m open to Senior and Principal Software Engineer roles, and to
                 consulting on architecture, cloud migration and platform
                 modernisation. The fastest way to reach me is email.
               </p>

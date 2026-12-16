@@ -26,7 +26,7 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 const siteUrl = "https://tulshidas39.github.io";
-const description = `${profile.role} in ${profile.location} with 6+ years building scalable enterprise applications on ASP.NET Core, MSSQL, AWS and Azure.`;
+const description = `${profile.role} in ${profile.location} with 6+ years building scalable backend and full-stack systems with TypeScript, React, Node.js and .NET.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -37,11 +37,12 @@ export const metadata: Metadata = {
   description,
   keywords: [
     profile.name,
-    ".NET developer",
-    "ASP.NET Core",
-    "C#",
-    "software engineer Bangladesh",
+    "TypeScript developer",
+    "React",
+    "Node.js",
     "full stack developer",
+    "software engineer Bangladesh",
+    ".NET",
     "Azure",
     "AWS",
   ],
